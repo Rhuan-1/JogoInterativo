@@ -10,6 +10,14 @@ router.use('/', homeRoutes);
 router.get('/gabinete', function (req, res) {
     res.render('gabinete');
 })
+router.get('/quizgabinete', function (req, res) {
+    res.render('quizgabinete');
+})
+router.get('/internet', function (req, res) {
+    res.render('internet');
+})
+
+
 
 // Aqui você pode adicionar outras rotas no futuro:
 // const userRoutes = require('./user');
